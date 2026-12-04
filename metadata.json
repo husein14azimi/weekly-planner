@@ -1,0 +1,6 @@
+{
+  "name": "weekly plan",
+  "description": "Mobile-first generic weekly hourly task planner with customizable categories in Material Design 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

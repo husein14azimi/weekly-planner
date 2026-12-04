@@ -1,0 +1,100 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --md-primary: #006a60;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #9cf2e3;
+  --md-on-primary-container: #00201c;
+
+  --md-secondary: #4a635f;
+  --md-on-secondary: #ffffff;
+  --md-secondary-container: #cce8e2;
+  --md-on-secondary-container: #05201c;
+
+  --md-tertiary: #456179;
+  --md-on-tertiary: #ffffff;
+  --md-tertiary-container: #cbe6ff;
+  --md-on-tertiary-container: #001e30;
+
+  --md-surface: #f7faf8;
+  --md-surface-container-lowest: #ffffff;
+  --md-surface-container-low: #f1f5f3;
+  --md-surface-container: #ebf0ed;
+  --md-surface-container-high: #e5eae7;
+  --md-surface-container-highest: #dfe4e1;
+
+  --md-on-surface: #181d1b;
+  --md-on-surface-variant: #3f4946;
+  --md-outline: #6f7976;
+  --md-outline-variant: #bec9c5;
+
+  --md-error: #ba1a1a;
+  --md-on-error: #ffffff;
+  --md-error-container: #ffdad6;
+  --md-on-error-container: #410002;
+}
+
+.dark {
+  --md-primary: #72d6ca;
+  --md-on-primary: #003731;
+  --md-primary-container: #005048;
+  --md-on-primary-container: #9cf2e3;
+
+  --md-secondary: #b1ccc6;
+  --md-on-secondary: #1c3531;
+  --md-secondary-container: #334b47;
+  --md-on-secondary-container: #cce8e2;
+
+  --md-tertiary: #adcae6;
+  --md-on-tertiary: #143349;
+  --md-tertiary-container: #2d4a60;
+  --md-on-tertiary-container: #cbe6ff;
+
+  --md-surface: #101413;
+  --md-surface-container-lowest: #0b0f0e;
+  --md-surface-container-low: #181d1b;
+  --md-surface-container: #1c211f;
+  --md-surface-container-high: #262b29;
+  --md-surface-container-highest: #313634;
+
+  --md-on-surface: #e0e3e1;
+  --md-on-surface-variant: #bec9c5;
+  --md-outline: #899390;
+  --md-outline-variant: #3f4946;
+
+  --md-error: #ffb4ab;
+  --md-on-error: #690005;
+  --md-error-container: #93000a;
+  --md-on-error-container: #ffdad6;
+}
+
+html {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--md-surface);
+  color: var(--md-on-surface);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
